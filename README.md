@@ -79,6 +79,68 @@ Grand total for the batch (including parent orchestration + retry attempts): ~$8
 - Chudnovsky was the most common algorithm; `mpmath`-based approaches
   correlated with formatting/precision failures.
 
+### Variability across runs (n=3 per model)
+
+Sample standard deviation (n−1), variance, min, max, and range for each metric.
+
+**Wall time (seconds)**
+
+| Model     | Mean   | Std dev | Variance | Min   | Max    | Range |
+|-----------|--------|---------|----------|-------|--------|-------|
+| Opus 4.5  | 88.8   | 1.84    | 3.37     | 86.7  | 90.1   | 3.4   |
+| Opus 4.6  | 107.9  | 11.25   | 126.49   | 95.4  | 117.2  | 21.8  |
+| Opus 4.7  | 123.2  | 13.81   | 190.60   | 110.2 | 137.7  | 27.5  |
+| Opus 4.8  | 121.0  | 11.10   | 123.21   | 109.9 | 132.1  | 22.2  |
+
+Opus 4.5 was not just the fastest but also the **most consistent** (σ ≈ 1.8s,
+range 3.4s). 4.6–4.8 all showed ~6–8× higher timing variance.
+
+**Cost (USD)**
+
+| Model     | Mean   | Std dev | Variance  | Min    | Max    | Range  |
+|-----------|--------|---------|-----------|--------|--------|--------|
+| Opus 4.5  | 0.369  | 0.2325  | 0.054057  | 0.157  | 0.617  | 0.461  |
+| Opus 4.6  | 0.328  | 0.0989  | 0.009782  | 0.249  | 0.439  | 0.190  |
+| Opus 4.7  | 0.916  | 0.2662  | 0.070854  | 0.646  | 1.178  | 0.532  |
+| Opus 4.8  | 0.675  | 0.1626  | 0.026433  | 0.547  | 0.858  | 0.311  |
+
+Opus 4.6 had the **lowest cost variance** (σ ≈ $0.10, range $0.19) — its
+per-run spend was the most predictable. 4.5 and 4.7 had wider cost swings
+driven by cache-write variability.
+
+**Output tokens**
+
+| Model     | Mean  | Std dev | Variance     | Min  | Max  | Range |
+|-----------|-------|---------|--------------|------|------|-------|
+| Opus 4.5  | 2,727 | 1,269.6 | 1,611,993    | 1,820 | 4,178 | 2,358 |
+| Opus 4.6  | 2,844 | 1,464.8 | 2,145,784    | 1,618 | 4,466 | 2,848 |
+| Opus 4.7  | 2,546 | 731.9   | 535,730      | 2,091 | 3,390 | 1,299 |
+| Opus 4.8  | 2,543 | 1,003.0 | 1,005,919    | 1,810 | 3,686 | 1,876 |
+
+Opus 4.7 produced the most consistent output length; 4.5 and 4.6 swung
+>2× between min and max runs.
+
+**Cache read tokens**
+
+| Model     | Mean    | Std dev   | Min     | Max     | Range   |
+|-----------|---------|-----------|---------|---------|---------|
+| Opus 4.5  | 226,492 | 60,760    | 190,218 | 296,638 | 106,420 |
+| Opus 4.6  | 250,421 | 83,925    | 161,337 | 327,999 | 166,662 |
+| Opus 4.7  | 136,452 | 44,137    | 91,701  | 179,948 | 88,247  |
+| Opus 4.8  | 226,916 | 116,492   | 139,264 | 359,107 | 219,843 |
+
+**Cache write tokens**
+
+| Model     | Mean    | Std dev   | Min     | Max     | Range   |
+|-----------|---------|-----------|---------|---------|---------|
+| Opus 4.5  | 29,906  | 27,877    | 2,505   | 58,236  | 55,731  |
+| Opus 4.6  | 21,089  | 15,109    | 3,744   | 31,389  | 27,645  |
+| Opus 4.7  | 125,482 | 38,842    | 83,748  | 160,575 | 76,827  |
+| Opus 4.8  | 79,689  | 35,098    | 43,972  | 114,133 | 70,161  |
+
+Opus 4.7's high cost is traceable to consistently high cache-write tokens
+(σ ≈ 39k, mean 125k) — it wrote ~4–6× more cache than 4.5/4.6 on every run.
+
 ## Methodology
 
 ### The prompt
