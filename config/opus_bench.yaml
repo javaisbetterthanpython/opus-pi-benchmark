@@ -1,0 +1,24 @@
+# Opus 4.5–4.8 micro-benchmark (isolated pi computation task).
+# agent_model: Cursor CLI / Task subagent model id
+models:
+  - slug: opus-4.5
+    display: Opus 4.5
+    agent_model: claude-4.5-opus-high-thinking
+
+  - slug: opus-4.6
+    display: Opus 4.6
+    agent_model: claude-4.6-opus-high-thinking
+
+  - slug: opus-4.7
+    display: Opus 4.7
+    agent_model: claude-opus-4-7-thinking-xhigh
+
+  - slug: opus-4.8
+    display: Opus 4.8
+    agent_model: claude-opus-4-8-thinking-high
+
+# Runs per model (each run gets its own isolated workspace)
+runs_per_model: 3
+
+# Expected pi digits for validation (reference constant)
+verify_digits: 50

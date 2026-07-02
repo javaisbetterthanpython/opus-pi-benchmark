@@ -1,0 +1,34 @@
+{
+  "slug": "opus-4.7",
+  "run_index": 3,
+  "run_id": "opus-4.7-run03",
+  "checks": {
+    "compute_pi_exists": true,
+    "result_md_exists": true,
+    "verify_exit_zero": true,
+    "digits_exit_zero": true,
+    "pi_matches_reference": true,
+    "result_md_nonempty": true
+  },
+  "passed": true,
+  "verify_exit_code": 0,
+  "digits_exit_code": 0,
+  "exec_wall_seconds": 0.085,
+  "result_md_bytes": 481,
+  "line_count": 88,
+  "metrics": {
+    "slug": "opus-4.7",
+    "display": "Opus 4.7",
+    "agent_model": "claude-opus-4-7-thinking-xhigh",
+    "run_index": 3,
+    "run_id": "opus-4.7-run03",
+    "batch_id": "batch-20260701T030817Z-7e38470e",
+    "started_at": 1782875320.0647318,
+    "finished_at": 1782875469.2029598,
+    "wall_clock_seconds": 149.14,
+    "status": "finished",
+    "agent_reply": "Built, verified 50 digits, wrote RESULT.md.",
+    "workspace": "/home/runner/Documents/Coding/model_comparisons/runs/opus-bench/opus-4.7-run03/workspace",
+    "runner": "cursor_task_subagent"
+  }
+}

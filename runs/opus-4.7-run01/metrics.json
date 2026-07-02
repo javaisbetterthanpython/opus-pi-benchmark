@@ -1,0 +1,20 @@
+{
+  "slug": "opus-4.7",
+  "display": "Opus 4.7",
+  "agent_model": "claude-opus-4-7-thinking-xhigh",
+  "run_index": 1,
+  "run_id": "opus-4.7-run01",
+  "batch_id": "batch-20260701T030817Z-7e38470e",
+  "started_at": 1782875320.064731,
+  "finished_at": 1782875469.017341,
+  "wall_clock_seconds": 137.7,
+  "status": "finished",
+  "runner": "cursor_task_subagent",
+  "wall_clock_source": "workspace file mtimes",
+  "input_tokens": 14,
+  "output_tokens": 3390,
+  "cache_read_input_tokens": 179948,
+  "cache_write_input_tokens": 160575,
+  "total_cost_usd": 1.1784,
+  "cost_source": "cursor_dashboard_events_bench_window"
+}

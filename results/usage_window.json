@@ -1,0 +1,239 @@
+{
+  "window": {
+    "start_ms": 1782875020064,
+    "end_ms": 1782875734996,
+    "start_s": 1782875320.064726,
+    "end_s": 1782875434.9960313
+  },
+  "by_model": {
+    "composer-2.5": {
+      "spend_cents": 48.14061975479126,
+      "event_count": 3,
+      "input_tokens": 130879,
+      "output_tokens": 28203,
+      "cache_read_tokens": 1727296,
+      "cache_write_tokens": 0,
+      "spend_usd": 0.4814061975479126
+    },
+    "claude-opus-4-8-thinking-high": {
+      "spend_cents": 259.99450302124023,
+      "event_count": 4,
+      "input_tokens": 66,
+      "output_tokens": 13586,
+      "cache_read_tokens": 997005,
+      "cache_write_tokens": 281834,
+      "spend_usd": 2.5999450302124023
+    },
+    "claude-opus-4-7-thinking-xhigh": {
+      "spend_cents": 347.75695037841797,
+      "event_count": 4,
+      "input_tokens": 49,
+      "output_tokens": 18544,
+      "cache_read_tokens": 717424,
+      "cache_write_tokens": 424802,
+      "spend_usd": 3.4775695037841796
+    },
+    "claude-4.6-opus-high-thinking": {
+      "spend_cents": 98.45060157775879,
+      "event_count": 3,
+      "input_tokens": 35,
+      "output_tokens": 8531,
+      "cache_read_tokens": 751262,
+      "cache_write_tokens": 63268,
+      "spend_usd": 0.9845060157775879
+    },
+    "claude-4.5-opus-high-thinking": {
+      "spend_cents": 110.59447479248047,
+      "event_count": 3,
+      "input_tokens": 190,
+      "output_tokens": 8181,
+      "cache_read_tokens": 679477,
+      "cache_write_tokens": 89717,
+      "spend_usd": 1.1059447479248048
+    }
+  },
+  "opus_events": [
+    {
+      "model": "claude-opus-4-8-thinking-high",
+      "display": "Opus 4.8",
+      "timestamp": "1782875386147",
+      "spend_usd": 0.8579252624511718,
+      "tokenUsage": {
+        "inputTokens": 16,
+        "outputTokens": 2133,
+        "cacheWriteTokens": 114133,
+        "cacheReadTokens": 182378,
+        "totalCents": 85.79252624511719
+      }
+    },
+    {
+      "model": "claude-opus-4-8-thinking-high",
+      "display": "Opus 4.8",
+      "timestamp": "1782875385241",
+      "spend_usd": 0.620948257446289,
+      "tokenUsage": {
+        "inputTokens": 12,
+        "outputTokens": 1810,
+        "cacheWriteTokens": 80961,
+        "cacheReadTokens": 139264,
+        "totalCents": 62.094825744628906
+      }
+    },
+    {
+      "model": "claude-opus-4-7-thinking-xhigh",
+      "display": "Opus 4.7",
+      "timestamp": "1782875384088",
+      "spend_usd": 0.9239492797851563,
+      "tokenUsage": {
+        "inputTokens": 11,
+        "outputTokens": 2091,
+        "cacheWriteTokens": 132123,
+        "cacheReadTokens": 91701,
+        "totalCents": 92.39492797851562
+      }
+    },
+    {
+      "model": "claude-opus-4-7-thinking-xhigh",
+      "display": "Opus 4.7",
+      "timestamp": "1782875382647",
+      "spend_usd": 0.6462339782714843,
+      "tokenUsage": {
+        "inputTokens": 11,
+        "outputTokens": 2156,
+        "cacheWriteTokens": 83748,
+        "cacheReadTokens": 137708,
+        "totalCents": 64.62339782714844
+      }
+    },
+    {
+      "model": "claude-opus-4-8-thinking-high",
+      "display": "Opus 4.8",
+      "timestamp": "1782875371246",
+      "spend_usd": 0.5466284942626953,
+      "tokenUsage": {
+        "inputTokens": 20,
+        "outputTokens": 3686,
+        "cacheWriteTokens": 43972,
+        "cacheReadTokens": 359107,
+        "totalCents": 54.66284942626953
+      }
+    },
+    {
+      "model": "claude-opus-4-7-thinking-xhigh",
+      "display": "Opus 4.7",
+      "timestamp": "1782875370403",
+      "spend_usd": 1.1783877563476564,
+      "tokenUsage": {
+        "inputTokens": 14,
+        "outputTokens": 3390,
+        "cacheWriteTokens": 160575,
+        "cacheReadTokens": 179948,
+        "totalCents": 117.83877563476562
+      }
+    },
+    {
+      "model": "claude-4.6-opus-high-thinking",
+      "display": "Opus 4.6",
+      "timestamp": "1782875360429",
+      "spend_usd": 0.24864450454711914,
+      "tokenUsage": {
+        "inputTokens": 14,
+        "outputTokens": 2447,
+        "cacheWriteTokens": 3744,
+        "cacheReadTokens": 327999,
+        "totalCents": 24.864450454711914
+      }
+    },
+    {
+      "model": "claude-4.6-opus-high-thinking",
+      "display": "Opus 4.6",
+      "timestamp": "1782875358572",
+      "spend_usd": 0.2970072555541992,
+      "tokenUsage": {
+        "inputTokens": 9,
+        "outputTokens": 1618,
+        "cacheWriteTokens": 28135,
+        "cacheReadTokens": 161337,
+        "totalCents": 29.700725555419922
+      }
+    },
+    {
+      "model": "claude-4.5-opus-high-thinking",
+      "display": "Opus 4.5",
+      "timestamp": "1782875356334",
+      "spend_usd": 0.1564852523803711,
+      "tokenUsage": {
+        "inputTokens": 44,
+        "outputTokens": 1820,
+        "cacheWriteTokens": 2505,
+        "cacheReadTokens": 190218,
+        "totalCents": 15.64852523803711
+      }
+    },
+    {
+      "model": "claude-4.5-opus-high-thinking",
+      "display": "Opus 4.5",
+      "timestamp": "1782875353844",
+      "spend_usd": 0.33223548889160154,
+      "tokenUsage": {
+        "inputTokens": 50,
+        "outputTokens": 2183,
+        "cacheWriteTokens": 28976,
+        "cacheReadTokens": 192621,
+        "totalCents": 33.223548889160156
+      }
+    },
+    {
+      "model": "claude-opus-4-8-thinking-high",
+      "display": "Opus 4.8",
+      "timestamp": "1782875341867",
+      "spend_usd": 0.5744430160522461,
+      "tokenUsage": {
+        "inputTokens": 18,
+        "outputTokens": 5957,
+        "cacheWriteTokens": 42768,
+        "cacheReadTokens": 316256,
+        "totalCents": 57.44430160522461
+      }
+    },
+    {
+      "model": "claude-opus-4-7-thinking-xhigh",
+      "display": "Opus 4.7",
+      "timestamp": "1782875336911",
+      "spend_usd": 0.7289984893798828,
+      "tokenUsage": {
+        "inputTokens": 13,
+        "outputTokens": 10907,
+        "cacheWriteTokens": 48356,
+        "cacheReadTokens": 308067,
+        "totalCents": 72.89984893798828
+      }
+    },
+    {
+      "model": "claude-4.6-opus-high-thinking",
+      "display": "Opus 4.6",
+      "timestamp": "1782875331456",
+      "spend_usd": 0.4388542556762695,
+      "tokenUsage": {
+        "inputTokens": 12,
+        "outputTokens": 4466,
+        "cacheWriteTokens": 31389,
+        "cacheReadTokens": 261926,
+        "totalCents": 43.88542556762695
+      }
+    },
+    {
+      "model": "claude-4.5-opus-high-thinking",
+      "display": "Opus 4.5",
+      "timestamp": "1782875326016",
+      "spend_usd": 0.6172240066528321,
+      "tokenUsage": {
+        "inputTokens": 96,
+        "outputTokens": 4178,
+        "cacheWriteTokens": 58236,
+        "cacheReadTokens": 296638,
+        "totalCents": 61.7224006652832
+      }
+    }
+  ]
+}

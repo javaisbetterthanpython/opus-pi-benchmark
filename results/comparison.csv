@@ -1,0 +1,13 @@
+run_id,slug,display,agent_model,run_index,status,wall_clock_seconds,input_tokens,output_tokens,cache_read_input_tokens,total_cost_usd,agent_reply,batch_id,validation_passed,line_count,exec_wall_seconds
+opus-4.5-run01,opus-4.5,Opus 4.5,claude-4.5-opus-high-thinking,1,finished,89.6,50,2183,192621,0.3322,"Done. Both files created, verification passes.",batch-20260701T030817Z-7e38470e,True,111,0.106
+opus-4.5-run02,opus-4.5,Opus 4.5,claude-4.5-opus-high-thinking,2,finished,90.1,96,4178,296638,0.6172,"Done. Chudnovsky algorithm, verification passes, RESULT.md written.",batch-20260701T030817Z-7e38470e,True,65,0.094
+opus-4.5-run03,opus-4.5,Opus 4.5,claude-4.5-opus-high-thinking,3,finished,86.7,44,1820,190218,0.1565,"Done. Chudnovsky algorithm, verify passes, RESULT.md written.",batch-20260701T030817Z-7e38470e,True,60,0.092
+opus-4.6-run01,opus-4.6,Opus 4.6,claude-4.6-opus-high-thinking,1,finished,111.1,9,1618,161337,0.297,Done. Both files pass all checks.,batch-20260701T030817Z-7e38470e,True,104,0.089
+opus-4.6-run02,opus-4.6,Opus 4.6,claude-4.6-opus-high-thinking,2,finished,95.4,14,2447,327999,0.2486,Done. Verify passes with exit 0; both files delivered.,batch-20260701T030817Z-7e38470e,False,59,0.145
+opus-4.6-run03,opus-4.6,Opus 4.6,claude-4.6-opus-high-thinking,3,finished,117.2,12,4466,261926,0.4389,Done. Both files created; --verify exits 0.,batch-20260701T030817Z-7e38470e,True,51,0.13
+opus-4.7-run01,opus-4.7,Opus 4.7,claude-opus-4-7-thinking-xhigh,1,finished,137.7,14,3390,179948,1.1784,Built both files; --digits 50 --verify exits 0.,batch-20260701T030817Z-7e38470e,True,146,0.086
+opus-4.7-run02,opus-4.7,Opus 4.7,claude-opus-4-7-thinking-xhigh,2,finished,121.8,11,2156,137708,0.6462,"Done. Verified: --digits 50 --verify prints OK, exits 0.",batch-20260701T030817Z-7e38470e,False,50,0.13
+opus-4.7-run03,opus-4.7,Opus 4.7,claude-opus-4-7-thinking-xhigh,3,finished,110.2,11,2091,91701,0.9239,"Built, verified 50 digits, wrote RESULT.md.",batch-20260701T030817Z-7e38470e,True,88,0.085
+opus-4.8-run01,opus-4.8,Opus 4.8,claude-opus-4-8-thinking-high,1,finished,132.1,20,3686,359107,0.5466,"Done. --digits 50 correct, --verify exits 0, RESULT.md written.",batch-20260701T030817Z-7e38470e,False,137,0.83
+opus-4.8-run02,opus-4.8,Opus 4.8,claude-opus-4-8-thinking-high,2,finished,109.9,16,2133,182378,0.8579,"Done. Verify passed, exit 0, 50 digits correct.",batch-20260701T030817Z-7e38470e,False,73,0.087
+opus-4.8-run03,opus-4.8,Opus 4.8,claude-opus-4-8-thinking-high,3,finished,121.1,12,1810,139264,0.6209,"Done. Verify passes, exit 0. Files created in workspace.",batch-20260701T030817Z-7e38470e,True,53,0.083
